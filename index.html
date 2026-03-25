@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dharmesh Vasiya | Flutter Developer</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <!-- Particle spark trail on cursor move -->
+  <canvas class="cursor-canvas" id="cursorCanvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">DV<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="status-dot"></span> Open to Work
+      </div>
+      <h1 class="hero-name reveal">
+        Dharmesh<br/><span class="gradient-text">Vasiya</span>
+      </h1>
+      <p class="hero-title reveal">Flutter Developer</p>
+      <p class="hero-tagline reveal">
+        Crafting pixel-perfect, high-performance mobile experiences<br/>for Android &amp; iOS with Flutter &amp; Dart.
+      </p>
+      <div class="hero-btns reveal">
+        <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
+        <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Contact Me</a>
+      </div>
+      <div class="hero-socials reveal">
+        <a href="https://www.linkedin.com/in/dharmesh-vasiya-02b877303/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="mailto:vasiyadharmesh9662@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <!-- HERO PHOTO -->
+    <div class="hero-visual">
+      <div class="hero-photo-wrapper reveal">
+        <!--
+        ╔══════════════════════════════════════════════════════╗
+        ║  HOW TO ADD YOUR PROFESSIONAL PHOTO:                ║
+        ║  1. Name your photo file:  photo.jpg                ║
+        ║     (or photo.png / photo.webp)                     ║
+        ║  2. Put it in the SAME folder as index.html         ║
+        ║  3. Refresh browser — your photo will appear!       ║
+        ║                                                      ║
+        ║  If photo is missing, a stylish DV avatar shows.    ║
+        ╚══════════════════════════════════════════════════════╝
+        -->
+        <div class="hero-photo-frame">
+          <img
+            src="photo.jpg"
+            alt="Dharmesh Vasiya - Flutter Developer"
+            class="hero-photo"
+            id="heroPhoto"
+            onerror="this.style.display='none';document.getElementById('photoFallback').style.display='flex';"
+          />
+          <div class="photo-fallback" id="photoFallback" style="display:none;">
+            <div class="fallback-initials">DV</div>
+            <p class="fallback-hint">Place <strong>photo.jpg</strong><br/>in portfolio folder</p>
+          </div>
+          <!-- Animated rings -->
+          <div class="photo-ring ring-1"></div>
+          <div class="photo-ring ring-2"></div>
+          <div class="photo-ring ring-3"></div>
+        </div>
+        <!-- Floating info badges -->
+        <div class="photo-badge pb-flutter">
+          <i class="fab fa-flutter"></i> Flutter Dev
+        </div>
+        <div class="photo-badge pb-exp">
+          <i class="fas fa-trophy"></i> 2+ Yrs Exp
+        </div>
+        <div class="photo-badge pb-apps">
+          <i class="fas fa-mobile-alt"></i> 5+ Apps
+        </div>
+        <div class="photo-glow"></div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-arrow"><i class="fas fa-chevron-down"></i></div>
+    </a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-tag reveal">Who I Am</div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2 class="section-title">Building Apps That <span class="gradient-text">People Love</span></h2>
+          <p>I'm Dharmesh Vasiya, a passionate Flutter Developer based in Rajkot, India. I specialize in building beautiful, cross-platform mobile applications that deliver seamless user experiences on both Android and iOS.</p>
+          <p>With hands-on experience in Dart, GetX state management, Firebase, and REST API integration, I turn complex requirements into clean, maintainable code. I care deeply about UI/UX, performance, and writing code that stands the test of time.</p>
+          <p>Currently contributing at Divine IT Solution, I've shipped production apps and collaborated closely with design and backend teams to bring ideas to life.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num" data-target="2">0</span>+
+              <span class="stat-label">Years Exp.</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="5">0</span>+
+              <span class="stat-label">Apps Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="10">0</span>+
+              <span class="stat-label">Happy Clients</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Let's Work Together <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="about-visual reveal">
+          <div class="about-card-stack">
+            <div class="about-card c1"><i class="fab fa-flutter"></i><span>Flutter Expert</span></div>
+            <div class="about-card c2"><i class="fas fa-mobile-alt"></i><span>Mobile First</span></div>
+            <div class="about-card c3"><i class="fas fa-fire"></i><span>Firebase</span></div>
+            <div class="about-img-box">
+              <img
+                src="photo.jpg"
+                alt="Dharmesh Vasiya"
+                class="about-photo"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+              />
+              <div class="initials-avatar" style="display:none;">DV</div>
+              <div class="location-badge"><i class="fas fa-map-marker-alt"></i> Rajkot, India</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section skills" id="skills">
+    <div class="skills-bg"></div>
+    <div class="container">
+      <div class="section-tag reveal">What I Know</div>
+      <h2 class="section-title center reveal">My <span class="gradient-text">Tech Stack</span></h2>
+      <p class="section-sub reveal">Technologies I work with daily to craft outstanding mobile experiences</p>
+      <div class="skills-grid">
+        <div class="skill-card reveal" data-delay="0">
+          <div class="skill-icon" style="--c:#54c5f8"><i class="fab fa-flutter"></i></div>
+          <h3>Flutter</h3>
+          <p>Cross-platform UI framework for building natively compiled mobile, web & desktop apps.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          <span class="skill-pct">92%</span>
+        </div>
+        <div class="skill-card reveal" data-delay="100">
+          <div class="skill-icon" style="--c:#00b4d8"><i class="fas fa-code"></i></div>
+          <h3>Dart</h3>
+          <p>Client-optimized language for fast apps on any platform — the heart of Flutter.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          <span class="skill-pct">88%</span>
+        </div>
+        <div class="skill-card reveal" data-delay="200">
+          <div class="skill-icon" style="--c:#ff9800"><i class="fas fa-fire-alt"></i></div>
+          <h3>Firebase</h3>
+          <p>Authentication, Firestore, Cloud Storage and Realtime Database for backend power.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <span class="skill-pct">80%</span>
+        </div>
+        <div class="skill-card reveal" data-delay="300">
+          <div class="skill-icon" style="--c:#4caf50"><i class="fas fa-exchange-alt"></i></div>
+          <h3>REST APIs</h3>
+          <p>Integrating external APIs using http & dio packages with clean service layer architecture.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span class="skill-pct">85%</span>
+        </div>
+        <div class="skill-card reveal" data-delay="400">
+          <div class="skill-icon" style="--c:#e91e63"><i class="fas fa-layer-group"></i></div>
+          <h3>State Management</h3>
+          <p>GetX, Provider & BLoC for scalable, reactive state management in complex apps.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="83"></div></div>
+          <span class="skill-pct">83%</span>
+        </div>
+        <div class="skill-card reveal" data-delay="500">
+          <div class="skill-icon" style="--c:#9c27b0"><i class="fab fa-git-alt"></i></div>
+          <h3>Git & GitHub</h3>
+          <p>Version control, collaborative workflows, branching strategies and CI/CD integration.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          <span class="skill-pct">78%</span>
+        </div>
+        <div class="skill-card reveal" data-delay="600">
+          <div class="skill-icon" style="--c:#ff5722"><i class="fas fa-paint-brush"></i></div>
+          <h3>UI/UX Design</h3>
+          <p>Responsive layouts, custom widgets, animations and Material Design implementation.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          <span class="skill-pct">82%</span>
+        </div>
+        <div class="skill-card reveal" data-delay="700">
+          <div class="skill-icon" style="--c:#00bcd4"><i class="fas fa-store"></i></div>
+          <h3>App Deployment</h3>
+          <p>Publishing apps to Google Play Store and Apple App Store with full release management.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          <span class="skill-pct">75%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-tag reveal">What I've Built</div>
+      <h2 class="section-title center reveal">Featured <span class="gradient-text">Projects</span></h2>
+      <p class="section-sub reveal">A selection of mobile apps built with Flutter</p>
+      <div class="projects-grid">
+        <div class="project-card reveal" data-delay="0">
+          <div class="project-img" style="--c1:#54c5f8;--c2:#0288d1">
+            <i class="fas fa-shopping-cart"></i>
+            <div class="project-img-label">E-Commerce</div>
+          </div>
+          <div class="project-body">
+            <h3>Amazon Clone</h3>
+            <p>A pixel-perfect Amazon-style e-commerce mobile app built with Flutter — featuring product grids, cart, checkout, dynamic navigation and Material Design patterns.</p>
+            <div class="tech-stack"><span>Flutter</span><span>Dart</span><span>GetX</span><span>REST API</span></div>
+            <div class="project-btns">
+              <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal" data-delay="150">
+          <div class="project-img" style="--c1:#e91e63;--c2:#880e4f">
+            <i class="fas fa-store"></i>
+            <div class="project-img-label">Full Stack</div>
+          </div>
+          <div class="project-body">
+            <h3>E-Commerce App</h3>
+            <p>A fully functional e-commerce app with REST API integration (FakeStoreAPI), product listing, cart management, user authentication and dynamic routing.</p>
+            <div class="tech-stack"><span>Flutter</span><span>Dart</span><span>REST APIs</span><span>GetX</span></div>
+            <div class="project-btns">
+              <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal" data-delay="300">
+          <div class="project-img" style="--c1:#ff9800;--c2:#e65100">
+            <i class="fas fa-fire"></i>
+            <div class="project-img-label">Firebase</div>
+          </div>
+          <div class="project-body">
+            <h3>Firebase Auth App</h3>
+            <p>A mobile app with complete Firebase Authentication — login, signup, password reset, Google Sign-In and user profile management with real-time Firestore.</p>
+            <div class="tech-stack"><span>Flutter</span><span>Firebase</span><span>Firestore</span><span>Auth</span></div>
+            <div class="project-btns">
+              <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal" data-delay="450">
+          <div class="project-img" style="--c1:#4caf50;--c2:#1b5e20">
+            <i class="fas fa-tasks"></i>
+            <div class="project-img-label">Productivity</div>
+          </div>
+          <div class="project-body">
+            <h3>Task Manager</h3>
+            <p>A clean and intuitive task management app with categories, reminders, local storage and beautiful animations, following clean architecture principles.</p>
+            <div class="tech-stack"><span>Flutter</span><span>Dart</span><span>GetX</span><span>Hive</span></div>
+            <div class="project-btns">
+              <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+              <a href="#" class="btn btn-sm btn-outline"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="section experience" id="experience">
+    <div class="exp-bg"></div>
+    <div class="container">
+      <div class="section-tag reveal">My Journey</div>
+      <h2 class="section-title center reveal">Work <span class="gradient-text">Experience</span></h2>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <div>
+                <h3>Junior Flutter Developer</h3>
+                <span class="company">Divine IT Solution</span>
+              </div>
+              <span class="duration"><i class="fas fa-calendar-alt"></i> Nov 2025 – Present</span>
+            </div>
+            <p class="location"><i class="fas fa-map-marker-alt"></i> Rajkot, India</p>
+            <ul class="timeline-points">
+              <li>Worked on form validation, state management, and API integration for live production apps.</li>
+              <li>Fixed bugs, improved app performance, and optimized UI/UX based on client feedback.</li>
+              <li>Collaborated with designers and backend teams to deliver features on time.</li>
+              <li>Deployed mobile applications to the Google Play Store and Apple App Store.</li>
+            </ul>
+            <div class="timeline-tags"><span>Flutter</span><span>Dart</span><span>GetX</span><span>Firebase</span></div>
+          </div>
+        </div>
+        <div class="timeline-item reveal" data-delay="200">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-top">
+              <div>
+                <h3>Intern Flutter Developer</h3>
+                <span class="company">JDK Group</span>
+              </div>
+              <span class="duration"><i class="fas fa-calendar-alt"></i> 6 Months</span>
+            </div>
+            <p class="location"><i class="fas fa-map-marker-alt"></i> Bhavnagar, India</p>
+            <ul class="timeline-points">
+              <li>Learned and implemented Flutter fundamentals including widgets, layouts and navigation.</li>
+              <li>Assisted in developing UI screens and integrating basic app functionality.</li>
+              <li>Worked with form validation, API consumption and Firebase basics.</li>
+              <li>Gained practical exposure to real-world mobile app development workflows.</li>
+            </ul>
+            <div class="timeline-tags"><span>Flutter</span><span>Dart</span><span>Firebase</span><span>APIs</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section-tag reveal">Academic Background</div>
+      <h2 class="section-title center reveal">My <span class="gradient-text">Education</span></h2>
+      <div class="edu-grid">
+        <div class="edu-card reveal">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="edu-body">
+            <span class="edu-badge">Bachelor's Degree</span>
+            <h3>B.E. – Information Technology</h3>
+            <p class="edu-school"><i class="fas fa-university"></i> Shantilal Shah Government Engineering College</p>
+            <p class="edu-loc"><i class="fas fa-map-marker-alt"></i> Sidsar, Bhavnagar</p>
+          </div>
+        </div>
+        <div class="edu-card reveal" data-delay="200">
+          <div class="edu-icon"><i class="fas fa-school"></i></div>
+          <div class="edu-body">
+            <span class="edu-badge">Higher Secondary</span>
+            <h3>HSC – Science</h3>
+            <p class="edu-school"><i class="fas fa-university"></i> B.N. Virani Higher Secondary School</p>
+            <p class="edu-loc"><i class="fas fa-map-marker-alt"></i> Bhavnagar, Gujarat</p>
+          </div>
+        </div>
+        <div class="edu-card reveal" data-delay="400">
+          <div class="edu-icon"><i class="fas fa-language"></i></div>
+          <div class="edu-body">
+            <span class="edu-badge">Languages</span>
+            <h3>Communication Skills</h3>
+            <div class="lang-list">
+              <span><i class="fas fa-check-circle"></i> English</span>
+              <span><i class="fas fa-check-circle"></i> Hindi</span>
+              <span><i class="fas fa-check-circle"></i> Gujarati</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <div class="contact-bg"></div>
+    <div class="container">
+      <div class="section-tag reveal">Get In Touch</div>
+      <h2 class="section-title center reveal">Let's <span class="gradient-text">Connect</span></h2>
+      <p class="section-sub reveal">Have a project in mind? I'd love to hear from you.</p>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Contact Information</h3>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fas fa-phone"></i></div>
+            <div><span class="ci-label">Phone</span><a href="tel:+919662225971">+91 9662225971</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+            <div><span class="ci-label">Email</span><a href="mailto:vasiyadharmesh9662@gmail.com">vasiyadharmesh9662@gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div><span class="ci-label">Location</span><span>Rajkot, Gujarat, India</span></div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/dharmesh-vasiya-02b877303/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://wa.me/919662225971" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Dharmesh Vasiya" autocomplete="off"/>
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com"/>
+            <span class="form-error" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; Built by <span class="gradient-text">Dharmesh Vasiya</span> · Flutter Developer</p>
+      <p class="footer-sub">© 2025 All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ===== FABs ===== -->
+  <div class="fab-group">
+    <a href="https://wa.me/919662225971" target="_blank" class="fab fab-whatsapp" aria-label="Chat on WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+      <span class="fab-tooltip">Chat on WhatsApp</span>
+    </a>
+    <a href="mailto:vasiyadharmesh9662@gmail.com" class="fab fab-email" aria-label="Send Email">
+      <i class="fas fa-envelope"></i>
+      <span class="fab-tooltip">Send Email</span>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
